@@ -38,6 +38,6 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
           local-dir: ./public/
-          server-dir: ./sites/
+          server-dir: /www/leo-nc.info/
           dangerous-clean-slate: false
           log-level: verbose

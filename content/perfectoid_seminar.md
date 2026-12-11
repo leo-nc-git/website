@@ -20,7 +20,7 @@ I will give at least the first two sessions. Then participants are invited to pr
 5. _(2 november:Léo)_ Perfectizations, follow-up (Aspects of p-adic Hodge theory. Section 4) [Notes.](/pdf/ppmLec4.pdf)
 7. _(16 november:Léo)_ Perfectoid crystals and overconvergent sheaves. (Aspects of p-adic Hodge theory. Section 5) [Notes.](/pdf/ppmLec5.pdf)
 8. _(30 november:Emre)_ Riemman-Hilbert in mixed char. (Aspects of p-adic Hodge theory. Section 6) [Notes.](/pdf/ppmLec6.pdf)
-9. _(7 december:Léo)_ Almost coherence and RH (Aspects of p-adic Hodge theory. Section 7) and duality and t-exactness properties (Aspects of p-adic Hodge theory. Section 9 and 10). Overview of results. [Notes.](/pdf/ppmLec7.pdf)
+9. _(7 december:Léo)_ Almost coherence and RH (Aspects of p-adic Hodge theory. Section 7), duality and t-exactness properties (Aspects of p-adic Hodge theory. Section 9 and 10). Overview of results. [Notes.](/pdf/ppmLec7.pdf)
 11. _(14 december:)_ Applcations to vanishing theorems (Aspects of p-adic Hodge theory. Section 11).
 
 
